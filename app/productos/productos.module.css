@@ -1,0 +1,55 @@
+:root {
+    --main-bg-color: #F3DFC1;
+    --text-color: #434343;
+    --bg-rosa: #FFB08D;
+    --bg-amarillo: #F7DDAA;
+    --bg-verde: #85997F;
+    --bg-azul: #87B2B6;
+}
+
+.bg_rosa{
+    background-color: var(--bg-rosa);
+}
+
+.bg_amarillo{
+    background-color: var(--bg-amarillo);
+}
+
+.bg_verde{
+    background-color: var(--bg-verde);
+}
+
+.bg_azul{
+    background-color: var(--bg-azul);
+}
+
+.cont_prods{
+    min-height: 100dvh;
+}
+
+.texto_gris{
+    color: var(--text-color);
+}
+
+.texto_blanco{
+    color: whitesmoke;
+}
+
+.image_prod_destacado{
+    width: 100%;
+    max-width: 12rem;
+}
+
+@media (max-width: 48rem) {
+    .image_prod_destacado{
+    width: 6.5rem;
+}
+}
+
+.cont_arrow .arrow {
+    transition: transform 0.4s cubic-bezier(.25,.46,.45,.94);
+}
+
+.cont_arrow:hover .arrow {
+    transform: translateX(1rem) rotate(3deg);
+}

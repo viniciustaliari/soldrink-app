@@ -1,0 +1,85 @@
+.contactoSection {
+
+    text-align: center;
+    color: white;
+}
+
+.logoContainer{
+    background-color: black;
+}
+
+.logo{
+    color: #FF8800;
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 1rem 0;
+}
+
+.logo span {
+    font-weight: 200;
+    color: white;
+}
+
+.formularioContacto {
+    padding: 1rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    gap: 8rem;
+    flex-wrap: wrap;
+}
+
+.formularioContacto form{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+    max-width: 400px;
+    gap: 1rem;
+}
+
+.formularioContacto label {
+    font-size: 1.5rem;
+    margin-top: 10px;
+}
+
+.formularioContacto input, .formularioContacto textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    resize: none;
+    color: white;
+    background-color: black;
+}
+
+.boton{
+    border: 1px solid #000000;
+    border-radius: 0.5rem;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.boton:hover {
+    background-color: #000000;
+    transition: all 0.3s ease-in-out;
+    color: white;
+}
+
+@media (max-width: 974px) {
+    .formularioContacto {
+    padding: 1rem;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: black;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+}

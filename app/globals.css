@@ -1,26 +1,247 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+*{
+  box-sizing: border-box;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html{
+  min-width: 412px;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+  color: white;
+  min-width: 412px;
+  background-color: #E4E4E4;
+}
+
+.sec-bodega {
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../public/img/fondo-bodega.png');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: start;
+}
+
+.sec-bodega div{
+  margin: 15rem;
+}
+
+.sec-bodega h2 {
+  font-size: 2rem;
+  padding: 0 0 2rem 0;
+}
+.sec-bodega p {
+  width: 100%;
+  max-width: 40rem;
+  font-size: 1.2rem;
+  line-height: 1.5rem;
+  text-align: justify;
+}
+
+.boton-visitanos{
+  margin-top: 4rem;
+  width: 20rem !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: 1px solid white;
+  background: transparent;
+  padding: 1rem 1rem;
+}
+
+.boton-visitanos:hover{
+  background: white;
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+@media (max-width: 1200px) {
+  .sec-bodega div{
+    margin: 15rem 3rem;
+  }
+}
+
+.productos-destacados {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  padding: 17rem 20px 20px 20px;
+  color: #1a1616;
+}
+
+.producto {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.producto-imagen img {
+  width: 100%;
+  max-width: 500px;
+  min-width: 400px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.producto-info h2 {
+  margin: 0 0 10px;
+  font-size: 1.8rem;
+}
+
+.producto-info p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* PRODUCTO UNO: imagen izquierda por defecto */
+.producto-uno .producto-imagen {
+  order: 1;
+}
+
+.producto-uno .producto-info {
+  order: 2;
+}
+
+/* PRODUCTO DOS: texto → imagen en desktop */
+.producto-dos .producto-info {
+  order: 1;
+}
+
+.producto-dos .producto-imagen {
+  order: 2;
+}
+
+.producto-dos{
+  padding-bottom: 2rem;
+}
+
+/* Mobile: imagen siempre arriba y texto abajo */
+@media (max-width: 768px) {
+  .producto {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .producto-uno,
+  .producto-dos {
+    flex-direction: column;
+  }
+
+  .producto-uno .producto-imagen,
+  .producto-dos .producto-imagen {
+    order: 1;
+  }
+
+  .producto-uno .producto-info,
+  .producto-dos .producto-info {
+    order: 2;
+  }
+}
+
+
+.prod-des-title{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.sobre-nosotros{
+  background-color: #1a1616;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sobre-nosotros-contenido{
+  width: 100%;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 20px;
+  color: white;
+}
+
+.sobre-nosotros-item{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.flecha{
+  width: 63px;
+  height: 15px;
+  margin-bottom: 30%;
+}
+
+@media (max-width: 1060px) {
+  .sobre-nosotros{
+  flex-direction: column;
+  }
+
+  .sobre-nosotros-item{
+    flex-direction: column;
+  }
+
+  .flecha{
+    transform: rotate(90deg);
+  }
+
+  .img-copas{
+    transform: translateY(2rem);
+  }
+
+}
+
+.linea-blanca{
+  width: 60%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.5);
+  margin: 20px 0;
+}
+
+.img-copas{
+  width: 100%;
+  max-width: 700px;
+  transform: translateY(9rem);
+}
+
+.sobre-nosotros-texto p{
+
+}
+
+.sobre-nosotros-texto h2{
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #FF8800;
+}
+.sobre-nosotros-texto{
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  padding: 40px 20px;
+  color: white;
+}
+
+.sobre-nosotros-centrado{
+  padding: 1rem 5rem;
+  max-width: 1900px;
+}
+
+@media (max-width: 1060px) {
+  .img-copas{
+    transform: translateY(4rem);
+  }
+
 }

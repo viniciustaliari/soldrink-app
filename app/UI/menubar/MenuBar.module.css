@@ -1,0 +1,81 @@
+.menuBar{
+    position: absolute;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 1rem 2rem 0.5rem 2rem; /* más aire abajo */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.548);
+}
+
+/* Desktop */
+.menuItems{
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    padding-bottom: 0.6rem;
+    transition: all 0.3s ease;
+}
+
+/* Botón hamburguesa */
+.burgerButton{
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding-bottom: 6px;        /* espacio debajo del icono */
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.burgerLine{
+    width: 28px;
+    height: 3px;
+    background: white;
+    transition: 0.35s ease;
+}
+
+/* Animación a X */
+.line1Open{
+    transform: translateY(8px) rotate(45deg);
+}
+.line2Open{
+    opacity: 0;
+}
+.line3Open{
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+    .burgerButton{
+        display: flex;
+    }
+
+    .menuItems{
+        position: absolute;
+        top: 75px;
+        right: 0;
+        width: 100%;
+        flex-direction: column;
+        background: rgba(0,0,0,0.85);
+        padding: 1.5rem 0;
+        display: flex;
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-10px);
+    }
+
+    .menuOpen{
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .menuItems li{
+        text-align: center;
+        padding: 0.6rem 0;
+        font-size: 1.1rem;
+    }
+}
