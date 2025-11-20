@@ -28,7 +28,7 @@ export default function MenuBar() {
         <li><Link href="../productos">Productos</Link></li>
         <li><Link href="../nosotros">Nosotros</Link></li>
         <li><Link href="#formulario">Contacto</Link></li>
-        <li><Link href="/">Idioma</Link></li>
+        {/* <li><Link href="/">Idioma</Link></li> */}
       </ul>
     </nav>
   );

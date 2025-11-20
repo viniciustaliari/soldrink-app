@@ -2,51 +2,24 @@ const productos = [
   {
     id: 1,
     imagen: "/img/prod-des-1.png",
+    nombre: "Vino Tinto Reserva",
     descripcion:
       "ORGÁNICAS PROPIAS DE LOS VINOS TRADICIONALES DE LA ZONA...",
   },
   {
     id: 2,
     imagen: "/img/prod-des-2.png",
+    nombre: "Vino Tinto Reserva",
     descripcion:
       "CARACTERÍSTICAS ÚNICAS EN COLOR Y AROMA QUE DEFINEN SU PERSONALIDAD.",
   },
   {
     id: 3,
     imagen: "/img/prod-des-2.png",
+    nombre: "Vino Tinto Reserva",
     descripcion:
       "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
   },
-  {
-    id: 4,
-    imagen: "/img/prod-des-2.png",
-    descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
-  },
-  {
-    id: 5,
-    imagen: "/img/prod-des-2.png",
-    descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
-  },
-  {
-    id: 6,
-    imagen: "/img/prod-des-2.png",
-    descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
-  },
-  {
-    id: 7,
-    imagen: "/img/prod-des-2.png",
-    descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
-  },
-  {
-    id: 8,
-    imagen: "/img/prod-des-2.png",
-    descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
-  }
 ];
 
 export default function Catalogo() {
@@ -67,6 +40,7 @@ export default function Catalogo() {
               alt={prod.descripcion}
               className="w-48 h-48 object-contain mb-5"
             />
+            <h5 className="text-xl text-gray-700 leading-relaxed tracking-wide font-bold">{prod.nombre}</h5>
             <p className="text-sm text-gray-700 leading-relaxed tracking-wide">
               {prod.descripcion}
             </p>

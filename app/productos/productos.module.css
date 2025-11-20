@@ -37,7 +37,14 @@
 
 .image_prod_destacado{
     width: 100%;
+    max-width: 7rem;
+}
+
+@media (min-width: 2100px) {
+    .image_prod_destacado{
+    width: 100%;
     max-width: 12rem;
+}
 }
 
 @media (max-width: 48rem) {

@@ -13,21 +13,21 @@ export default function Home() {
         <div className="sobre-nosotros-item">
           <div className="sobre-nosotros-contenido">
             <Image  src="/img/esp.png" alt="Nosotros" width={200} height={100} />
-            <p>Otra descripción breve, esta vez acompañada por una imagen que ha decidido ponerse al lado derecho.</p>
+            <p>Las uvas se cultivan y se cosechan en su punto justo de madurez, cuando el equilibrio entre azúcar y acidez es óptimo.</p>
           </div>
           <Image className="flecha" src="/img/flecha.png" alt="Nosotros" width={50} height={50} />
         </div>
         <div className="sobre-nosotros-item">
           <div className="sobre-nosotros-contenido">
             <Image  src="/img/barril.png" alt="Nosotros" width={150} height={100} />
-            <p>Otra descripción breve, esta vez acompañada por una imagen que ha decidido ponerse al lado derecho.</p>
+            <p>El mosto fermenta y luego el vino reposa en barriles, donde la madera aporta aromas y suaviza su carácter.</p>
           </div>
           <Image className="flecha" src="/img/flecha.png" alt="Nosotros" width={50} height={50} />
         </div>
         <div className="sobre-nosotros-item">
           <div className="sobre-nosotros-contenido">
             <Image  src="/img/vino.png" alt="Nosotros" width={140} height={100} />
-            <p>Otra descripción breve, esta vez acompañada por una imagen que ha decidido ponerse al lado derecho.</p>
+            <p>Se filtra, se embotella y se distribuye, llegando finalmente a tiendas y mesas donde se disfruta.</p>
           </div>
         </div>
       </section>
@@ -58,15 +58,35 @@ export default function Home() {
             <Image src="/img/prod-des-1.png" alt="Producto 2" width={300} height={200} />
           </div>
           <div className="producto-info">
-            <h2>Mimosa de Limón</h2>
-            <p>Una breve descripción que explica por qué este producto merece existir entre los destacados.</p>
+            <h2>Mimosa</h2>
+            <p>Nuestra mimosa es una mezcla ligera de jugo de naranja y vino espumoso, con un carácter fresco y burbujeante que la hace ideal para brindis y brunch.</p>
           </div>
         </div>
 
         <div className="producto producto-dos">
           <div className="producto-info">
-            <h2>Mimosa de Naranja</h2>
-            <p>Otra descripción breve, esta vez acompañada por una imagen que ha decidido ponerse al lado derecho.</p>
+            <h2>Sangría</h2>
+            <p>Nuestra sangría es una combinación de vino con frutas y un toque dulce, ofreciendo un perfil refrescante y festivo perfecto para compartir.</p>
+          </div>
+          <div className="producto-imagen">
+            <Image src="/img/prod-des-2.png" alt="Producto 2" width={300} height={200} />
+          </div>
+        </div>
+
+        <div className="producto producto-uno">
+          <div className="producto-imagen">
+            <Image src="/img/prod-des-1.png" alt="Producto 2" width={300} height={200} />
+          </div>
+          <div className="producto-info">
+            <h2>Vermouth</h2>
+            <p>Nuestro vermouth es un vino infusionado con hierbas y especias, con aromas complejos y un sabor equilibrado, pensado para disfrutar en la hora del aperitivo.</p>
+          </div>
+        </div>
+
+        <div className="producto producto-dos">
+          <div className="producto-info">
+            <h2>Vino dulce</h2>
+            <p>Nuestro vino dulce es un vino suave con matices de fruta madura y un dulzor agradable, ideal para acompañar postres o momentos de calma.</p>
           </div>
           <div className="producto-imagen">
             <Image src="/img/prod-des-2.png" alt="Producto 2" width={300} height={200} />
@@ -84,9 +104,11 @@ export default function Home() {
             condiciones óptimas de temperatura y humedad, asegurando que cada
             producto conserve su frescura y sabor excepcionales.
           </p>
-          <Link href="/">
+          <a href="https://maps.app.goo.gl/Mryh6t1b3t826Le4A" 
+                      target="_blank" 
+                      rel="noopener noreferrer">
             <p className="boton-visitanos">Visítenos</p>
-          </Link>
+          </a>
         </div>
       </section>
       <Contacto/>
