@@ -69,13 +69,13 @@ export default function Home() {
             <p>Nuestra sangría es una combinación de vino con frutas y un toque dulce, ofreciendo un perfil refrescante y festivo perfecto para compartir.</p>
           </div>
           <div className="producto-imagen">
-            <Image src="/img/prod-des-2.png" alt="Producto 2" width={300} height={200} />
+            <Image src="/img/sangria_1.png" alt="Producto 2" width={300} height={200} />
           </div>
         </div>
 
         <div className="producto producto-uno">
           <div className="producto-imagen">
-            <Image src="/img/prod-des-1.png" alt="Producto 2" width={300} height={200} />
+            <Image src="/img/vermouth_01.png" alt="Producto 2" width={300} height={200} />
           </div>
           <div className="producto-info">
             <h2>Vermouth</h2>
@@ -89,7 +89,7 @@ export default function Home() {
             <p>Nuestro vino dulce es un vino suave con matices de fruta madura y un dulzor agradable, ideal para acompañar postres o momentos de calma.</p>
           </div>
           <div className="producto-imagen">
-            <Image src="/img/prod-des-2.png" alt="Producto 2" width={300} height={200} />
+            <Image src="/img/dulce_01.png" alt="Producto 2" width={300} height={200} />
           </div>
         </div>
       </section>

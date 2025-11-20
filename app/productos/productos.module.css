@@ -37,21 +37,9 @@
 
 .image_prod_destacado{
     width: 100%;
-    max-width: 7rem;
+    max-width: 20rem;
 }
 
-@media (min-width: 2100px) {
-    .image_prod_destacado{
-    width: 100%;
-    max-width: 12rem;
-}
-}
-
-@media (max-width: 48rem) {
-    .image_prod_destacado{
-    width: 6.5rem;
-}
-}
 
 .cont_arrow .arrow {
     transition: transform 0.4s cubic-bezier(.25,.46,.45,.94);
@@ -59,4 +47,8 @@
 
 .cont_arrow:hover .arrow {
     transform: translateX(1rem) rotate(3deg);
+}
+
+.img_mimosa {
+    min-width: 26rem;
 }

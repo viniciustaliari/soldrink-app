@@ -1,24 +1,24 @@
 const productos = [
   {
     id: 1,
-    imagen: "/img/prod-des-1.png",
-    nombre: "Vino Tinto Reserva",
+    imagen: "/img/mojito_01.png",
+    nombre: "Mojito",
     descripcion:
-      "ORGÁNICAS PROPIAS DE LOS VINOS TRADICIONALES DE LA ZONA...",
+      "EL MOJITO ES UNA MEZCLA REFRESCANTE DE RON, LIMA, AZÚCAR, MENTA Y SODA, RECONOCIDA POR SU SABOR FRESCO Y AROMÁTICO.",
   },
   {
     id: 2,
-    imagen: "/img/prod-des-2.png",
-    nombre: "Vino Tinto Reserva",
+    imagen: "/img/vino_blanco.png",
+    nombre: "Vino blanco",
     descripcion:
-      "CARACTERÍSTICAS ÚNICAS EN COLOR Y AROMA QUE DEFINEN SU PERSONALIDAD.",
+      "EL VINO BLANCO ES UNA BEBIDA LIGERA Y AROMÁTICA, CON MATICES FRESCOS Y AFRUTADOS QUE LO HACEN IDEAL PARA MOMENTOS CÁLIDOS Y COMIDAS SUAVES.",
   },
   {
     id: 3,
-    imagen: "/img/prod-des-2.png",
-    nombre: "Vino Tinto Reserva",
+    imagen: "/img/Vino_Tinto_1.png",
+    nombre: "Vino Tinto",
     descripcion:
-      "SABOR EQUILIBRADO Y PERFIL AROMÁTICO SUAVE PROPIO DE LA REGIÓN.",
+      "EL VINO TINTO ES UN VINO DE CARÁCTER INTENSO, CON AROMAS PROFUNDOS Y SABORES AFRUTADOS O ESPECIADOS, PERFECTO PARA ACOMPAÑAR COMIDAS SABROSAS Y ENCUENTROS RELAJADOS.",
   },
 ];
 

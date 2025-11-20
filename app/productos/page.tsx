@@ -17,9 +17,9 @@ export default function Productos() {
         <h5 className={"text-2xl py-10 ps-10" + " " +styles.texto_gris}>CATALOGO</h5>
         <div className="flex justify-center py-20">
           <img
-            src="/img/vino_tinto.png"
+            src="/img/mimosa.png"
             alt="Nosotros Image 1"
-            className={styles.image_prod_destacado}
+            className={styles.image_prod_destacado + " " + styles.img_mimosa}
           />
         </div>
         <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_gris}>MIMOSA</p>
@@ -30,10 +30,10 @@ export default function Productos() {
         </div>
 
       <div className={"w-full md:w-1/2 xl:w-1/4" + " " + styles.bg_amarillo +" " + styles.cont_prods}>
-        <h5 className={"text-2xl py-10 ps-10" + " " +styles.texto_gris}>CATALOGO</h5>
+        <h5 className={"text-2xl py-10 ps-10" + " " +styles.texto_gris}>&nbsp;</h5>
         <div className="flex justify-center py-20">
           <img
-            src="/img/vino_tinto.png"
+            src="/img/sangria.png"
             alt="Nosotros Image 1"
             className={styles.image_prod_destacado}
           />
@@ -46,10 +46,10 @@ export default function Productos() {
       </div>
 
       <div className={"w-full md:w-1/2 xl:w-1/4" + " " + styles.bg_verde +" " + styles.cont_prods}>
-        <h5 className={"text-2xl py-10 ps-10"}>CATALOGO</h5>
+        <h5 className={"text-2xl py-10 ps-10"}>&nbsp;</h5>
         <div className="flex justify-center py-20">
           <img
-            src="/img/vino_tinto.png"
+            src="/img/vermouth.png"
             alt="Nosotros Image 1"
             className={styles.image_prod_destacado}
           />
@@ -62,10 +62,10 @@ export default function Productos() {
       </div>
 
       <div className={"w-full md:w-1/2 xl:w-1/4" + " " + styles.bg_azul +" " + styles.cont_prods}>
-        <h5 className={"text-2xl py-10 ps-10"}>CATALOGO</h5>
+        <h5 className={"text-2xl py-10 ps-10"}>&nbsp;</h5>
         <div className="flex justify-center py-20">
           <img
-            src="/img/vino_tinto.png"
+            src="/img/dulce.png"
             alt="Nosotros Image 1"
             className={styles.image_prod_destacado}
           />
