@@ -5,17 +5,9 @@ export default function Footer() {
     <footer className={Style.footer}>
       <div className={Style.content}>
         <p>
-          <a 
-            href="https://maps.app.goo.gl/Mryh6t1b3t826Le4A" 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className={Style.link}
-          >
-            Bodega Conde De Alba S.A – Madrid, España
-          </a>
         </p>
-        <p>soldrink.exports@gmail.com</p>
-        <p>+34 600 123 456</p>
+        <p><a href="mailto:soldrink.exports@gmail.com">soldrink.exports@gmail.com</a></p>
+        <p><a href="tel:+34685744273">+34 685744273</a></p>
       </div>
     </footer>
   );

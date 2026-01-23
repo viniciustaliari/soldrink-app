@@ -15,6 +15,10 @@ body {
   background-color: #E4E4E4;
 }
 
+/* ================================
+   HERO / BODEGA
+================================== */
+
 .sec-bodega {
   width: 100%;
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('../public/img/fondo-bodega.png');
@@ -33,6 +37,7 @@ body {
   font-size: 2rem;
   padding: 0 0 2rem 0;
 }
+
 .sec-bodega p {
   width: 100%;
   max-width: 40rem;
@@ -66,93 +71,170 @@ body {
   }
 }
 
+/* ================================
+   PRODUCTOS DESTACADOS
+   Compacto + intercalado automático
+   Imágenes sin recorte + destaque sutil en Mimosa
+================================== */
+
 .productos-destacados {
   width: 100%;
-  max-width: 1100px;
+  max-width: 1000px;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 60px;
-  padding: 17rem 20px 20px 20px;
+  gap: 32px;
+  padding: 10rem 20px 30px;
   color: #1a1616;
 }
 
-.producto {
-  display: flex;
-  align-items: center;
-  gap: 40px;
-}
-
-.producto-imagen img {
-  width: 100%;
-  max-width: 500px;
-  min-width: 400px;
-  height: auto;
-  border-radius: 10px;
-}
-
-.producto-info h2 {
-  margin: 0 0 10px;
-  font-size: 1.8rem;
-}
-
-.producto-info p {
-  margin: 0;
-  font-size: 1rem;
-  line-height: 1.5;
-}
-
-/* PRODUCTO UNO: imagen izquierda por defecto */
-.producto-uno .producto-imagen {
-  order: 1;
-}
-
-.producto-uno .producto-info {
-  order: 2;
-}
-
-/* PRODUCTO DOS: texto → imagen en desktop */
-.producto-dos .producto-info {
-  order: 1;
-}
-
-.producto-dos .producto-imagen {
-  order: 2;
-}
-
-.producto-dos{
-  padding-bottom: 2rem;
-}
-
-/* Mobile: imagen siempre arriba y texto abajo */
-@media (max-width: 768px) {
-  .producto {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .producto-uno,
-  .producto-dos {
-    flex-direction: column;
-  }
-
-  .producto-uno .producto-imagen,
-  .producto-dos .producto-imagen {
-    order: 1;
-  }
-
-  .producto-uno .producto-info,
-  .producto-dos .producto-info {
-    order: 2;
-  }
-}
-
-
 .prod-des-title{
   text-align: center;
-  font-size: 2.5rem;
-  margin-bottom: 2rem;
+  font-size: 2.1rem;
+  margin-bottom: 0.25rem;
 }
+
+/* Contenedor de cada producto */
+.producto {
+  display: flex;
+  align-items: center;     /* alineación vertical */
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 10px;      /* leve padding para que respire sin “vasto” */
+}
+
+/* intercalado automático (pares: imagen derecha) */
+.productos-destacados > .producto:nth-of-type(even) {
+  flex-direction: row-reverse;
+}
+
+/* Columna imagen: ancho consistente para alinear */
+.producto-imagen{
+  flex: 0 0 280px;         /* bloque estable para alinear filas */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ✅ Imagen SIN RECORTE */
+.producto-imagen img{
+  width: 100%;
+  max-width: 280px;
+  height: auto;            /* clave */
+  object-fit: contain;     /* clave: no corta */
+  border-radius: 10px;
+  display: block;
+}
+
+/* Columna texto */
+.producto-info{
+  flex: 1;
+  max-width: 560px;        /* alinea el “bloque” visual del texto */
+}
+
+.producto-info h2{
+  margin: 0 0 8px;
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+
+.producto-info p{
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.45;
+  color: #2b2b2b;
+}
+
+/* ================================
+   ⭐ Destacado SUTIL: Mimosa (primer producto)
+   Nada de sombra enorme ni fondos bestias
+================================== */
+
+.productos-destacados > .producto:first-of-type{
+  background: rgba(255, 255, 255, 0.55);   /* muy suave */
+  border: 1px solid rgba(255, 136, 0, 0.35);
+  border-radius: 14px;
+  padding: 14px 12px;
+  position: relative;
+}
+
+.productos-destacados > .producto:first-of-type::before{
+  content: "Destacado";
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 4px 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: rgba(26, 22, 22, 0.85);
+  background: rgba(255, 136, 0, 0.22);
+  border: 1px solid rgba(255, 136, 0, 0.25);
+  border-radius: 999px;
+}
+
+/* Un toque sutil al título también */
+.productos-destacados > .producto:first-of-type .producto-info h2{
+  color: #1a1616;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .productos-destacados {
+    gap: 26px;
+    padding-top: 8rem;
+  }
+
+  .producto-imagen{
+    flex-basis: 240px;
+  }
+
+  .producto-imagen img{
+    max-width: 240px;
+  }
+
+  .producto-info{
+    max-width: 600px;
+  }
+}
+
+/* Mobile: imagen arriba siempre */
+@media (max-width: 768px) {
+  .productos-destacados{
+    gap: 24px;
+    padding-top: 6rem;
+  }
+
+  .producto{
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+  }
+
+  .productos-destacados > .producto:nth-of-type(even){
+    flex-direction: column;
+  }
+
+  .producto-imagen{
+    flex-basis: auto;
+  }
+
+  .producto-imagen img{
+    max-width: 320px;
+  }
+
+  .producto-info{
+    max-width: 620px;
+  }
+
+  .productos-destacados > .producto:first-of-type::before{
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+
+/* ================================
+   SOBRE NOSOTROS
+================================== */
 
 .sobre-nosotros{
   background-color: #1a1616;
@@ -187,7 +269,7 @@ body {
 
 @media (max-width: 1060px) {
   .sobre-nosotros{
-  flex-direction: column;
+    flex-direction: column;
   }
 
   .sobre-nosotros-item{
@@ -201,7 +283,6 @@ body {
   .img-copas{
     transform: translateY(2rem);
   }
-
 }
 
 .linea-blanca{
@@ -217,21 +298,20 @@ body {
   transform: translateY(9rem);
 }
 
-.sobre-nosotros-texto p{
-
-}
-
 .sobre-nosotros-texto h2{
   font-size: 4rem;
+  line-height: 4rem;
   margin-bottom: 1rem;
   color: #FF8800;
 }
+
 .sobre-nosotros-texto{
   display: flex;
   flex-direction: column;
   align-items: end;
   padding: 40px 20px;
   color: white;
+  max-width: 700px;
 }
 
 .sobre-nosotros-centrado{
@@ -243,5 +323,4 @@ body {
   .img-copas{
     transform: translateY(4rem);
   }
-
 }

@@ -20,7 +20,7 @@ export default function Home() {
         <div className="sobre-nosotros-item">
           <div className="sobre-nosotros-contenido">
             <Image  src="/img/barril.png" alt="Nosotros" width={150} height={100} />
-            <p>El mosto fermenta y luego el vino reposa en barriles, donde la madera aporta aromas y suaviza su carácter.</p>
+            <p>El mosto fermenta y luego el vino reposa en barricas, donde la madera aporta aromas y suaviza su carácter.</p>
           </div>
           <Image className="flecha" src="/img/flecha.png" alt="Nosotros" width={50} height={50} />
         </div>
@@ -52,47 +52,57 @@ export default function Home() {
       </section>
 
       <section className="productos-destacados">
-        <h3 className="prod-des-title">Productos destacados</h3>
-        <div className="producto producto-uno">
-          <div className="producto-imagen">
-            <Image src="/img/prod-des-1.png" alt="Producto 2" width={300} height={200} />
-          </div>
-          <div className="producto-info">
-            <h2>Mimosa</h2>
-            <p>Nuestra mimosa es una mezcla ligera de jugo de naranja y vino espumoso, con un carácter fresco y burbujeante que la hace ideal para brindis y brunch.</p>
-          </div>
-        </div>
+  <h3 className="prod-des-title">Productos destacados</h3>
 
-        <div className="producto producto-dos">
-          <div className="producto-info">
-            <h2>Sangría</h2>
-            <p>Nuestra sangría es una combinación de vino con frutas y un toque dulce, ofreciendo un perfil refrescante y festivo perfecto para compartir.</p>
-          </div>
-          <div className="producto-imagen">
-            <Image src="/img/sangria_1.png" alt="Producto 2" width={300} height={200} />
-          </div>
-        </div>
+  <div className="producto">
+    <div className="producto-imagen">
+      <Image src="/img/prod-des-1.png" alt="Mimosa" width={220} height={150} />
+    </div>
+    <div className="producto-info">
+      <h2>Mimosa</h2>
+      <p>
+        Nuestra mimosa es una mezcla ligera de jugo de naranja y vino espumoso, con un carácter fresco y burbujeante que la hace ideal para brindis y brunch.
+      </p>
+    </div>
+  </div>
 
-        <div className="producto producto-uno">
-          <div className="producto-imagen">
-            <Image src="/img/vermouth_01.png" alt="Producto 2" width={300} height={200} />
-          </div>
-          <div className="producto-info">
-            <h2>Vermouth</h2>
-            <p>Nuestro vermouth es un vino infusionado con hierbas y especias, con aromas complejos y un sabor equilibrado, pensado para disfrutar en la hora del aperitivo.</p>
-          </div>
-        </div>
+  <div className="producto reverse">
+    <div className="producto-imagen">
+      <Image src="/img/sangria_1.png" alt="Sangría" width={220} height={150} />
+    </div>
+    <div className="producto-info">
+      <h2>Sangría</h2>
+      <p>
+        Nuestra sangría es una combinación de vino con frutas y un toque dulce, ofreciendo un perfil refrescante y festivo perfecto para compartir.
+      </p>
+    </div>
+  </div>
 
-        <div className="producto producto-dos">
-          <div className="producto-info">
-            <h2>Vino dulce</h2>
-            <p>Nuestro vino dulce es un vino suave con matices de fruta madura y un dulzor agradable, ideal para acompañar postres o momentos de calma.</p>
-          </div>
-          <div className="producto-imagen">
-            <Image src="/img/dulce_01.png" alt="Producto 2" width={300} height={200} />
-          </div>
-        </div>
-      </section>
+  <div className="producto">
+    <div className="producto-imagen">
+      <Image src="/img/vermouth_01.png" alt="Vermouth" width={220} height={150} />
+    </div>
+    <div className="producto-info">
+      <h2>Vermouth</h2>
+      <p>
+        Nuestro vermouth es un vino infusionado con hierbas y especias, con aromas complejos y un sabor equilibrado, pensado para disfrutar en la hora del aperitivo.
+      </p>
+    </div>
+  </div>
+
+  <div className="producto reverse">
+    <div className="producto-imagen">
+      <Image src="/img/dulce_01.png" alt="Vino dulce" width={220} height={150} />
+    </div>
+    <div className="producto-info">
+      <h2>Vino dulce</h2>
+      <p>
+        Nuestro vino dulce es un vino suave con matices de fruta madura y un dulzor agradable, ideal para acompañar postres o momentos de calma.
+      </p>
+    </div>
+  </div>
+</section>
+
 
       <section className="sec-bodega">
         <div>
@@ -104,10 +114,9 @@ export default function Home() {
             condiciones óptimas de temperatura y humedad, asegurando que cada
             producto conserve su frescura y sabor excepcionales.
           </p>
-          <a href="https://maps.app.goo.gl/Mryh6t1b3t826Le4A" 
-                      target="_blank" 
+          <a href="../nosotros"
                       rel="noopener noreferrer">
-            <p className="boton-visitanos">Visítenos</p>
+            <p className="boton-visitanos">Nosotros</p>
           </a>
         </div>
       </section>

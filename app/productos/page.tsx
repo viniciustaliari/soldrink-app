@@ -24,7 +24,7 @@ export default function Productos() {
         </div>
         <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_gris}>MIMOSA</p>
         <div id="btn-details" className={"flex items-center" + " " + styles.cont_arrow}>
-          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_gris} href="#mimosa_orange">MORE DETAILS</a>
+          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_gris} href="#mimosa_orange">MÁS DETALLES</a>
           <img className={"cursor-pointer" + " " + styles.arrow} src="/img/arrow.svg" alt="" width="50" />
         </div>
         </div>
@@ -40,7 +40,7 @@ export default function Productos() {
         </div>
         <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_gris}>SANGRÍA</p>
         <div id="btn-details" className={"flex items-center" + " " + styles.cont_arrow}>
-          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_gris} href="#mimosa_lemon">MORE DETAILS</a>
+          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_gris} href="#mimosa_lemon">MÁS DETALLES</a>
           <img className={"cursor-pointer" + " " + styles.arrow} src="/img/arrow.svg" alt="" width="50" />
         </div>
       </div>
@@ -49,14 +49,14 @@ export default function Productos() {
         <h5 className={"text-2xl py-10 ps-10"}>&nbsp;</h5>
         <div className="flex justify-center py-20">
           <img
-            src="/img/vermouth.png"
+            src="/img/mojito.png"
             alt="Nosotros Image 1"
             className={styles.image_prod_destacado}
           />
         </div>
-        <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_blanco}>VERMOUTH</p>
+        <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_blanco}>MOJITO</p>
         <div id="btn-details" className={"flex items-center" + " " + styles.cont_arrow}>
-          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_blanco} href="#white_wine">MORE DETAILS</a>
+          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_blanco} href="#white_wine">MÁS DETALLES</a>
           <img className={"cursor-pointer" + " " + styles.arrow} src="/img/arrow.svg" alt="" width="50" />
         </div>
       </div>
@@ -72,7 +72,7 @@ export default function Productos() {
         </div>
         <p className={"text-2xl font-bold ps-10 pt-10" + " " + styles.texto_blanco}>VINO DULCE</p>
         <div id="btn-details" className={"flex items-center" + " " + styles.cont_arrow}>
-          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_blanco} href="#red_wine">MORE DETAILS</a>
+          <a className={"text-2xl font-bold ps-10 cursor-pointer" + " " + styles.texto_blanco} href="#red_wine">MÁS DETALLES</a>
           <img className={"cursor-pointer" + " " + styles.arrow} src="/img/arrow.svg" alt="" width="50" />
         </div>
       </div>
@@ -96,7 +96,7 @@ export default function Productos() {
           </p>
 
           <p className={"text-xl ps-10 font-light" + " " + styles.texto_gris}>GRADUACIÓN ALCOHÓLICA</p>
-          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_gris}>11%</p>
+          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_gris}>6%</p>
 
         </div>
       </div>
@@ -112,22 +112,20 @@ export default function Productos() {
           </p>
 
           <p className={"text-xl ps-10 font-light" + " " + styles.texto_gris}>GRADUACIÓN ALCOHÓLICA</p>
-          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_gris}>11%</p>
+          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_gris}>7%</p>
         </div>
       </div>
 
       <div className={"w-full md:w-1/2 xl:w-1/4" + " " + styles.bg_verde +" " + styles.cont_prods}>
         <h5 className={"text-2xl py-10 ps-10"} id="white_wine">DETALLES</h5>
         <div className="py-20 flex flex-col pe-10 justify-center">
-          <p className={"text-3xl font-bold ps-10" + " " + styles.texto_blanco}>VERMOUTH</p>
+          <p className={"text-3xl font-bold ps-10" + " " + styles.texto_blanco}>MOJITO</p>
           <p className={"text-1xl ps-10 py-10 font-light" + " " + styles.texto_blanco}>
-            EL VERMOUTH ES UNA BEBIDA AROMÁTICA Y ELEGANTE 
-            A BASE DE VINO MACERADO CON HIERBAS Y ESPECIAS, 
-            DE SABOR COMPLEJO Y EQUILIBRADO, IDEAL PARA APERITIVOS Y MOMENTOS SOFISTICADOS.
+            EL MOJITO SIN ALCOHOL ES UNA MEZCLA REFRESCANTE DE LIMA, AZÚCAR, MENTA Y SODA, RECONOCIDA POR SU SABOR FRESCO Y AROMÁTICO.
           </p>
 
           <p className={"text-xl ps-10 font-light" + " " + styles.texto_blanco}>GRADUACIÓN ALCOHÓLICA</p>
-          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_blanco}>11%</p>
+          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_blanco}>0%</p>
 
         </div>
       </div>
@@ -143,7 +141,7 @@ export default function Productos() {
           </p>
 
           <p className={"text-xl ps-10 font-light" + " " + styles.texto_blanco}>GRADUACIÓN ALCOHÓLICA</p>
-          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_blanco}>11%</p>
+          <p className={"text-xl font-bold ps-10 pb-10" + " " + styles.texto_blanco}>11,5%</p>
 
         </div>
       </div>
