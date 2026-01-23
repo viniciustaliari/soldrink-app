@@ -4,9 +4,7 @@ import ScrollButton from '../hero/ScrollButton';
 export default function Hero() {
   const videos = [
     "/videos/video3.mp4",
-    "/videos/video1.mp4",
-    "/videos/video2.mp4",
-    
+    "/videos/video1.mp4",  
   ];
 
   const randomVideo = videos[Math.floor(Math.random() * videos.length)];

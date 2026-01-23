@@ -15,7 +15,7 @@ const productos = [
     id: 2,
     imagen: "/img/vino_blanco.png",
     nombre: "Vino blanco",
-    graduacion: "12.5% vol",
+    graduacion: "13% vol",
     descripcion:
       "EL VINO BLANCO ES UNA BEBIDA LIGERA Y AROMÁTICA, CON MATICES FRESCOS Y AFRUTADOS QUE LO HACEN IDEAL PARA MOMENTOS CÁLIDOS Y COMIDAS SUAVES.",
   },
